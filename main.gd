@@ -14,7 +14,14 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	queue_redraw()
-	pass
+	for i in 4:
+		var lane = notes[i]
+		while not lane.is_empty():
+			var note = lane[0]
+			if note < $Conductor.beat - 0.5:
+				lane.pop_front()
+			else:
+				break
 
 
 func _draw() -> void:
