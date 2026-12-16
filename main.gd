@@ -31,7 +31,7 @@ func _draw() -> void:
 		var end = Vector2(100 * i + 200, 720)
 		draw_line(start, end, Color.WHITE)
 		if i < 4:
-			var label_pos = Vector2(100 + (i+0.5) + 200, 620 + 30)
+			var label_pos = Vector2(100 * (i+0.5) + 200, 620 + 30)
 			draw_string(ThemeDB.fallback_font, label_pos, str(i+1), HORIZONTAL_ALIGNMENT_CENTER) 
 	var judge_start = Vector2(200, 620)
 	var judge_end = Vector2(100 * 4 +200, 620)
