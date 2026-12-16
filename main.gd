@@ -61,7 +61,7 @@ func _handle_lane_press(lane: int) -> void:
 	if lane_notes.is_empty():
 		return
 	var note = lane_notes[0]
-	score += 1
 
 	if abs($Conductor.beat - note) < 0.5:
 		lane_notes.pop_front()
+		score += 1
